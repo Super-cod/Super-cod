@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 100" width="680" height="100" role="img" aria-labelledby="wakeTitle wakeDesc">
+  <title id="wakeTitle">Do not wake the model</title>
+  <desc id="wakeDesc">An interactive button showing a sleepy cod and the warning: do not wake the model, click if you dare.</desc>
+
+  <style><![CDATA[
+    text { font-family: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace }
+    @keyframes halo { 0%,100% { opacity:.25 } 50% { opacity:.85 } }
+    .halo { animation:halo 2.8s ease-in-out infinite }
+    @keyframes bob { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-2px) } }
+    .bob { transform-box:fill-box; transform-origin:center; animation:bob 3.6s ease-in-out infinite }
+    @keyframes pulse { 0%,100% { opacity:.4 } 50% { opacity:1 } }
+    .pulse { animation:pulse 1.8s ease-in-out infinite }
+    @media (prefers-reduced-motion: reduce) { * { animation:none !important } }
+  ]]></style>
+
+  <rect class="halo" x="2" y="4" width="676" height="92" rx="46" fill="none" stroke="#FFC978" stroke-width="5"/>
+  <rect x="6" y="8" width="668" height="84" rx="42" fill="#23264A" stroke="#FFC978" stroke-width="2"/>
+
+  <!-- mini sleepy cod -->
+  <g class="bob">
+    <circle cx="56" cy="52" r="26" fill="#A9B7FF" stroke="#C5B4FF" stroke-width="2"/>
+    <ellipse cx="56" cy="62" rx="17" ry="10" fill="#E6DCFF"/>
+    <path d="M38 36 Q44 18 62 22 Q74 24 82 16 Q78 34 64 38 Z" fill="#FFC978"/>
+    <circle cx="83" cy="15" r="5" fill="#FFF6E9"/>
+    <rect x="36" y="34" width="38" height="8" rx="4" fill="#FFF6E9"/>
+    <path d="M45 51 q5 5 10 0 M59 51 q5 5 10 0" fill="none" stroke="#23264A" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="43" cy="58" rx="4" ry="2.5" fill="#FFB38A"/>
+    <ellipse cx="69" cy="58" rx="4" ry="2.5" fill="#FFB38A"/>
+  </g>
+
+  <text x="104" y="59" font-size="24" font-weight="700" fill="#FFF6E9">do not wake the model</text>
+  <circle class="pulse" cx="474" cy="50" r="5" fill="#FFC978"/>
+  <rect x="492" y="31" width="158" height="38" rx="19" fill="#191B3A" stroke="#FFB38A" stroke-width="1.5"/>
+  <text x="571" y="55" font-size="13.5" class="mono" fill="#FFB38A" text-anchor="middle">click if you dare</text>
+</svg>

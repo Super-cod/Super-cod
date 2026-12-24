@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310" role="img" aria-labelledby="surpriseTitle surpriseDesc">
+  <title id="surpriseTitle">You woke the model</title>
+  <desc id="surpriseDesc">A comic reveal: the sleepy cod snaps awake with wide eyes, then reveals it only blinked, yawned, and went back to fine-tuning.</desc>
+
+  <defs>
+    <radialGradient id="flash">
+      <stop offset="0" stop-color="#FFC978" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#FFC978" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style><![CDATA[
+    text { font-family: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace }
+    @keyframes dart { 0%,100% { transform:translateX(-2px) } 50% { transform:translateX(3px) } }
+    .dart { transform-box:fill-box; transform-origin:center; animation:dart 1.6s ease-in-out infinite }
+    @keyframes jump { 0%,100% { transform:translateY(0) rotate(-2deg) } 50% { transform:translateY(-7px) rotate(2deg) } }
+    .jump { transform-box:fill-box; transform-origin:50% 100%; animation:jump 2s ease-in-out infinite }
+    @keyframes bang { 0%,100% { transform:scale(.9) rotate(-8deg) } 50% { transform:scale(1.15) rotate(8deg) } }
+    .bang { transform-box:fill-box; transform-origin:center; animation:bang 1.4s ease-in-out infinite }
+    @keyframes pulse { 0%,100% { opacity:.4 } 50% { opacity:1 } }
+    .pulse { animation:pulse 2s ease-in-out infinite }
+    @media (prefers-reduced-motion: reduce) { * { animation:none !important } }
+  ]]></style>
+
+  <rect x="2" y="2" width="676" height="306" rx="24" fill="#191B3A" stroke="#FFC978" stroke-width="2"/>
+  <circle class="pulse" cx="140" cy="164" r="110" fill="url(#flash)"/>
+
+  <text x="36" y="54" font-size="28" font-weight="700" fill="#FFC978">you woke it.</text>
+  <text class="bang" x="618" y="58" font-size="44" font-weight="700" fill="#FFB38A">!</text>
+
+  <!-- wide-awake cod -->
+  <g class="jump">
+    <path d="M186 182 Q224 160 228 184 Q220 208 186 198 Z" fill="#93A3F5"/>
+    <path d="M70 196 C60 148 90 110 136 110 C182 110 202 148 196 198 C192 222 84 224 70 196 Z" fill="#A9B7FF" stroke="#C5B4FF" stroke-width="2"/>
+    <ellipse cx="134" cy="188" rx="50" ry="27" fill="#E6DCFF"/>
+    <path d="M104 114 Q112 74 152 84 Q180 90 202 66 Q190 110 156 120 Z" fill="#FFC978"/>
+    <circle cx="204" cy="64" r="9" fill="#FFF6E9"/>
+    <rect x="100" y="110" width="66" height="13" rx="6.5" fill="#FFF6E9" transform="rotate(-8 133 116)"/>
+    <!-- huge eyes -->
+    <circle cx="110" cy="150" r="17" fill="#FFF6E9" stroke="#23264A" stroke-width="2"/>
+    <circle cx="160" cy="150" r="17" fill="#FFF6E9" stroke="#23264A" stroke-width="2"/>
+    <g class="dart">
+      <circle cx="112" cy="151" r="7" fill="#23264A"/>
+      <circle cx="162" cy="151" r="7" fill="#23264A"/>
+      <circle cx="115" cy="148" r="2.5" fill="#FFF6E9"/>
+      <circle cx="165" cy="148" r="2.5" fill="#FFF6E9"/>
+    </g>
+    <ellipse cx="90" cy="170" rx="9" ry="5" fill="#FFB38A"/>
+    <ellipse cx="180" cy="170" rx="9" ry="5" fill="#FFB38A"/>
+    <ellipse cx="135" cy="174" rx="6" ry="8" fill="#23264A"/>
+    <path d="M140 179 q-1 9 -8 11" fill="none" stroke="#23264A" stroke-width="2" stroke-linecap="round"/>
+    <path d="M74 190 Q136 170 198 190 L202 224 L70 224 Z" fill="#8BE9C1"/>
+    <path d="M74 190 Q136 170 198 190" fill="none" stroke="#FFF6E9" stroke-width="3.5"/>
+  </g>
+
+  <!-- comic spark lines -->
+  <g stroke="#FFC978" stroke-width="3" stroke-linecap="round" class="pulse">
+    <line x1="64" y1="100" x2="50" y2="86"/>
+    <line x1="94" y1="82" x2="88" y2="64"/>
+    <line x1="210" y1="94" x2="224" y2="80"/>
+  </g>
+
+  <!-- reveal copy -->
+  <text x="256" y="108" font-size="19" font-weight="700" fill="#8BE9C1">loss ↑   naps ↓   vibes ↑</text>
+  <text x="256" y="152" font-size="17" fill="#FFF6E9">it blinked once, yawned,</text>
+  <text x="256" y="178" font-size="17" fill="#FFF6E9">and went right back to</text>
+  <text x="256" y="204" font-size="17" fill="#FFF6E9">fine-tuning.</text>
+
+  <rect x="256" y="226" width="336" height="42" rx="21" fill="#23264A" stroke="#8BE9C1" stroke-width="1.5"/>
+  <path d="M280 246 C280 240 288 238 292 243 C296 238 304 240 304 246 C304 253 292 260 292 260 C292 260 280 253 280 246 Z" fill="#FFB38A"/>
+  <text x="316" y="252" font-size="14" class="mono" fill="#8BE9C1">certified nap protector</text>
+
+  <text x="36" y="288" font-size="12.5" class="mono" fill="#C5B4FF">worth it? probably not. it forgives you, though.</text>
+</svg>

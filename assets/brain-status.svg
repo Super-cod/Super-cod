@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" role="img" aria-labelledby="brainTitle brainDesc">
+  <title id="brainTitle">Brain status: chilling 62%, training 23%, sleeping 15%</title>
+  <desc id="brainDesc">A joke dashboard with three softly animated progress bars for chilling, training and sleeping, labelled as unscientific and measured in naps.</desc>
+
+  <defs>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFC978"/>
+      <stop offset="1" stop-color="#FFB38A"/>
+    </linearGradient>
+    <linearGradient id="cool" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8BE9C1"/>
+      <stop offset="1" stop-color="#C5B4FF"/>
+    </linearGradient>
+    <linearGradient id="dream" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C5B4FF"/>
+      <stop offset="1" stop-color="#FFB38A"/>
+    </linearGradient>
+  </defs>
+
+  <style><![CDATA[
+    text { font-family: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace }
+    .fill { transform-box:fill-box; transform-origin:0% 50% }
+    @keyframes chill { 0%,100% { transform:scaleX(.60) } 50% { transform:scaleX(.65) } }
+    @keyframes train { 0%,100% { transform:scaleX(.21) } 50% { transform:scaleX(.26) } }
+    @keyframes sleep { 0%,100% { transform:scaleX(.14) } 50% { transform:scaleX(.18) } }
+    .b1 { animation:chill 6s ease-in-out infinite }
+    .b2 { animation:train 5s ease-in-out infinite 1s }
+    .b3 { animation:sleep 4.4s ease-in-out infinite 2s }
+    @keyframes floatZ { 0% { opacity:0; transform:translateY(6px) } 40% { opacity:1 } 100% { opacity:0; transform:translateY(-14px) } }
+    .zzz { transform-box:fill-box; transform-origin:center; animation:floatZ 3.8s ease-out infinite }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation:none !important }
+      .b1 { transform:scaleX(.62) } .b2 { transform:scaleX(.23) } .b3 { transform:scaleX(.15) }
+    }
+  ]]></style>
+
+  <rect x="2" y="2" width="676" height="336" rx="24" fill="#191B3A" stroke="#3C406F" stroke-width="2"/>
+
+  <!-- sleepy brain doodle -->
+  <path d="M50 70 C38 70 34 58 42 51 C38 42 46 32 56 36 C62 28 76 30 80 39 C90 38 96 48 92 57 C98 63 94 73 84 72 Z" fill="#C5B4FF"/>
+  <path d="M67 36 Q62 50 68 60 Q74 66 68 72" fill="none" stroke="#8A79C9" stroke-width="2"/>
+  <path d="M50 56 q4 4 8 0 M76 56 q4 4 8 0" fill="none" stroke="#23264A" stroke-width="2.5" stroke-linecap="round"/>
+  <text class="zzz" x="94" y="38" font-size="14" font-weight="700" fill="#FFC978">z</text>
+
+  <text x="112" y="57" font-size="27" font-weight="700" fill="#FFF6E9">brain status</text>
+  <text x="112" y="79" font-size="12.5" class="mono" fill="#C5B4FF">(totally scientific · measured in naps)</text>
+
+  <!-- chilling -->
+  <text x="36" y="132" font-size="19" font-weight="700" fill="#FFF6E9">chilling</text>
+  <text x="644" y="132" font-size="19" font-weight="700" fill="#FFC978" text-anchor="end">62%</text>
+  <rect x="36" y="144" width="608" height="18" rx="9" fill="#2E315C"/>
+  <rect class="fill b1" x="36" y="144" width="608" height="18" rx="9" fill="url(#warm)"/>
+
+  <!-- training -->
+  <text x="36" y="204" font-size="19" font-weight="700" fill="#FFF6E9">training</text>
+  <text x="644" y="204" font-size="19" font-weight="700" fill="#8BE9C1" text-anchor="end">23%</text>
+  <rect x="36" y="216" width="608" height="18" rx="9" fill="#2E315C"/>
+  <rect class="fill b2" x="36" y="216" width="608" height="18" rx="9" fill="url(#cool)"/>
+
+  <!-- sleeping -->
+  <text x="36" y="276" font-size="19" font-weight="700" fill="#FFF6E9">sleeping</text>
+  <text x="644" y="276" font-size="19" font-weight="700" fill="#C5B4FF" text-anchor="end">15%</text>
+  <rect x="36" y="288" width="608" height="18" rx="9" fill="#2E315C"/>
+  <rect class="fill b3" x="36" y="288" width="608" height="18" rx="9" fill="url(#dream)"/>
+
+  <text x="36" y="326" font-size="12.5" class="mono" fill="#FFB38A">*numbers are a joke, naps are real</text>
+  <text x="644" y="326" font-size="12.5" class="mono" fill="#8BE9C1" text-anchor="end">vibes: nominal</text>
+</svg>
